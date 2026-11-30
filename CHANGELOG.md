@@ -5,6 +5,11 @@ from `main` (see CONTRIBUTING.md, "Releasing").
 
 ## [Unreleased]
 
+## [0.5.4] - 2026-11-30
+
+### Fixed
+- bump better-auth from 1.7.26 to 1.7.27 (#45) (deps)
+
 ## [0.5.3] - 2026-11-27
 
 ### Fixed
@@ -315,7 +320,8 @@ from `main` (see CONTRIBUTING.md, "Releasing").
 - Docker image (Node 24 + Deno), an MCPB bundle (manifest v0.4) that prompts for keys, and
   third-party license notices in every artifact.
 
-[Unreleased]: https://github.com/blen-labs/uspto-mcp-server/compare/v0.5.3...HEAD
+[Unreleased]: https://github.com/blen-labs/uspto-mcp-server/compare/v0.5.4...HEAD
+[0.5.4]: https://github.com/blen-labs/uspto-mcp-server/compare/v0.5.3...v0.5.4
 [0.5.3]: https://github.com/blen-labs/uspto-mcp-server/compare/v0.5.2...v0.5.3
 [0.5.2]: https://github.com/blen-labs/uspto-mcp-server/compare/v0.5.1...v0.5.2
 [0.5.1]: https://github.com/blen-labs/uspto-mcp-server/compare/v0.5.0...v0.5.1
